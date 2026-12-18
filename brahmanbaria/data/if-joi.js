@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:joi"]={"join":[1885094,386306,234,156]};

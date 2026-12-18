@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mio"]={"mioroni":[247582],"mior":[274258,80370,181370,32],"miori":[302869,77624],"mioreroma":[651168],"miorir":[2391797],"miorosan":[2587267]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:isn"]={"isnahar":[1820652,62104]};

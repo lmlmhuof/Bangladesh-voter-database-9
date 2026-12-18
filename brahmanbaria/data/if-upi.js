@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upi"]={"upindr":[573430,350104,228025,426243,510555,249583],"upint":[1823235]};

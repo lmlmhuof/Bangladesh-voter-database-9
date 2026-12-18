@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:boy"]={"boyosa":[59242,454543,1952150,110939],"boyodunesa":[150127],"boyari":[365796],"boyosorer":[665629],"boyeja":[942345],"boyodun":[1059139],"boyoman":[1077452],"boyomer":[1272029],"boyomon":[1588190],"boyosar":[1799459],"boyoraj":[1925925],"boyojoyonti":[2033638,32],"boyoda":[2282027],"boyosama":[2330856],"boyolarani":[2422924]};

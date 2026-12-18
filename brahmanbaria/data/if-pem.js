@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pem"]={"pemolal":[830250],"pemanond":[1158998,192412,53244,112360,1026125],"pemonond":[2050626]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:smr"]={"smriti":[389535,1339708,5518,143260,1056]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sto"]={"stor":[169850,1366718,465605]};

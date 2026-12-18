@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rku"]={"rkusid":[259427,1947589]};

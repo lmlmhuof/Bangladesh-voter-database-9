@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emu"]={"emut":[144286],"emu":[1248664,206805],"emus":[1874050]};

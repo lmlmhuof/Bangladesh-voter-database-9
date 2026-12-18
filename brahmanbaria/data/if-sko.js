@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sko"]={"skot":[2026603]};

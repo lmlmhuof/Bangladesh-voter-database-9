@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nti"]={"ntipendr":[1881562]};

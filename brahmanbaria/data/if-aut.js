@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aut"]={"autajaman":[2018677]};

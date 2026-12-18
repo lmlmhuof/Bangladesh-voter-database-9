@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oan"]={"oan":[689581,58]};

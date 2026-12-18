@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pem"]={"pemoda":[493018,625074,1002999],"pemokut":[908082],"pemokarer":[949955,143441],"pemorajer":[1240527],"pemu":[1371327],"pema":[1450586],"pem":[1707183,867931],"pemoraj":[2047540]};

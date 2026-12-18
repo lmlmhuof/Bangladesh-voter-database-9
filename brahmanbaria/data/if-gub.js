@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gub"]={"gubindr":[818863,104575],"gubind":[901513,22135],"gubed":[1525902],"gubodhorn":[1937006],"gubes":[2002154],"gubirosan":[2179426]};

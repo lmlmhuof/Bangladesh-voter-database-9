@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ria"]={"riaru":[949634,834096]};

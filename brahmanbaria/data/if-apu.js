@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apu"]={"apuran":[572372,293780],"apu":[1654629,1938],"apurb":[2291888],"apusi":[2509765]};

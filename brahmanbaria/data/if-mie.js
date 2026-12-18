@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mie"]={"mieta":[1226012]};

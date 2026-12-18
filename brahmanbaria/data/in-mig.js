@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mig"]={"migo":[1715233]};

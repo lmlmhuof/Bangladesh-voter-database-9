@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bue"]={"buerola":[1450688]};

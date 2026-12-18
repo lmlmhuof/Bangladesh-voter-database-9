@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poi"]={"poil":[79321]};

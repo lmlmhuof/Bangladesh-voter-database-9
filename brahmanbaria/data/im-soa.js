@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:soa"]={"soa":[420946,972285]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tug"]={"tugoni":[345432],"tugolok":[859420,1129066],"tugodir":[2416878]};

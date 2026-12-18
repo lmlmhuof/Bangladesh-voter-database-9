@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ego"]={"egom":[1128718,372044,353898,97368],"egomotara":[1829840],"egoraji":[2118435]};

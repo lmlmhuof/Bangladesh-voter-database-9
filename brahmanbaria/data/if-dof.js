@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dof"]={"dofu":[6793,172,35,35],"dofedar":[274613,314941],"dofodar":[275383],"dofodor":[377571],"dofa":[641453],"dofe":[641479],"dofadar":[1489172,117348,338657,67433,304613]};

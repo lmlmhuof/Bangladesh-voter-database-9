@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iha"]={"ihara":[2227752,47984,34076]};

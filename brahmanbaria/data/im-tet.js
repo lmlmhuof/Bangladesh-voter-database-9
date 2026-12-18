@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tet"]={"tetori":[334268,1493127,164581,37860],"tetor":[2113354],"tetari":[2333464,76388],"teturi":[2596703,165,2158]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imr"]={"imrot":[1741147]};

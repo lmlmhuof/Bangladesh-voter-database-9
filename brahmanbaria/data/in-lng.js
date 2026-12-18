@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lng"]={"lngmala":[699486],"lngjan":[1662185,8637,520895],"lngnesa":[1714043],"lngsan":[1918633,5808,154324],"lng":[1930451,63035],"lngbanu":[2089669]};

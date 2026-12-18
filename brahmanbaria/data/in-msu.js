@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:msu"]={"msur":[2131377]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rka"]={"rkan":[298437,2100131,324],"rkatik":[1676667],"rka":[2025660]};

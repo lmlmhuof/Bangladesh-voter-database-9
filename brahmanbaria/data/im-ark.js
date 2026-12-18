@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ark"]={"arkis":[1109322]};

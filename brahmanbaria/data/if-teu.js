@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teu"]={"teural":[2098304]};

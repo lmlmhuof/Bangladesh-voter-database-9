@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tng"]={"tngu":[2019817],"tngjob":[2147741]};

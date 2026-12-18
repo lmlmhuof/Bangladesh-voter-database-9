@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pay"]={"payel":[367216,278],"payeb":[1120432,367778],"payakaji":[1333196],"payaj":[1383849],"payejul":[1697390],"payer":[1704005],"payes":[1850810],"payej":[2166236,4120,109995,26504]};

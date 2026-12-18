@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:meo"]={"meoya":[485740],"meoyadol":[509638],"meoyasan":[982816],"meo":[1915362],"meoyason":[1959935],"meoson":[2002181]};

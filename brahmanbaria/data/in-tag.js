@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tag"]={"tagojiya":[137940],"tagorid":[1092027],"tagobir":[1700924]};

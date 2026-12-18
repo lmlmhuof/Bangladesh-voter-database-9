@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nop"]={"nopu":[496205,1515190],"nopur":[576415,137552,401841,706135],"nopayel":[1706556],"nopendr":[1937105],"nopus":[1959251],"nopuri":[2115435]};

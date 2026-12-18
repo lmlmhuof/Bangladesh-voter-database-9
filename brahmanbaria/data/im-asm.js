@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asm"]={"asmoter":[966123]};

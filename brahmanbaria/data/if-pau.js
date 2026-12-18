@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pau"]={"paur":[1897222],"pausan":[2288929],"pauson":[2304724]};

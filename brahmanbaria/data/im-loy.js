@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:loy"]={"loyajur":[794404],"loyeda":[1477057,2,4],"loyela":[1622330,103825],"loyafa":[1785823],"loyoli":[1887827],"loyara":[2057521]};

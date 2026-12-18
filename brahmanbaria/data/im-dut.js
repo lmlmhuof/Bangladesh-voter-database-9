@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dut"]={"dut":[106555,1724733,131000],"dutopota":[856456],"dutonahar":[1485218],"dutoloti":[1606737],"dutobala":[1823781],"dutki":[2034381]};

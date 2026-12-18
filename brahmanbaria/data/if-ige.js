@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ige"]={"igedu":[1724193]};

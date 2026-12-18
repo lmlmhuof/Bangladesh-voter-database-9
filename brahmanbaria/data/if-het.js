@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:het"]={"hetis":[120228,6,44208],"hetu":[477458,100,312,160,45,434,2606],"hethayet":[764317],"hetayet":[1866700,232554]};

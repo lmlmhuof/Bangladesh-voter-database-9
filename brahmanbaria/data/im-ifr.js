@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ifr"]={"ifrifat":[397244]};

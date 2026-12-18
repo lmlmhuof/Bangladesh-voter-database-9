@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rem"]={"reman":[47109],"remat":[1073037],"remes":[1117784],"remasot":[1140418],"remot":[1177909,1123475],"remuali":[2161848]};

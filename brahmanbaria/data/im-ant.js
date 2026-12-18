@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ant"]={"antu":[124411,2460926,47,144],"antijer":[1260782],"antajer":[1444996,12],"antorosan":[1766464],"antoron":[2000677],"antiya":[2092876],"antara":[2435087],"ant":[2490238]};

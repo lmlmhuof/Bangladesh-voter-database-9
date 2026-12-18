@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afm"]={"afm":[340312,19565,6649,938984,2382,719],"afmosoman":[366355],"afmsorif":[950018]};

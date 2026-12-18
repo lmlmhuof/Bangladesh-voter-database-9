@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kie"]={"kiemnajomul":[25691],"kiem":[340081]};

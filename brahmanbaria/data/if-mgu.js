@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mgu"]={"mgul":[1925011]};

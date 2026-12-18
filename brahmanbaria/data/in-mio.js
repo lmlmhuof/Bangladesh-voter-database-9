@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mio"]={"mior":[354631,181426],"mio":[2256431,153251]};

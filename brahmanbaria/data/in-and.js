@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:and"]={"andu":[161852,1676318],"andalik":[656318]};

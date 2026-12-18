@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fit"]={"fita":[1010390,316047,351110],"fitema":[1274951],"fitja":[2275384],"fiton":[2383104]};

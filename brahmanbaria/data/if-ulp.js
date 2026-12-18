@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ulp"]={"ulpotali":[2246658]};

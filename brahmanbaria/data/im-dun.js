@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dun"]={"dungki":[158926,1652761],"dunesa":[293960,1442151],"duni":[499080],"duniyar":[515567],"dun":[614132],"duniya":[654162,36011,2],"duniyanesa":[682232],"dunahar":[851864,328719],"dunu":[1476617,248832],"dunufa":[1618134],"dunuma":[1700711],"dunonesa":[1748154,511508],"dunuba":[1847973]};

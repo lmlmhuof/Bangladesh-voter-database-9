@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ped"]={"peda":[306839,1494203,513055],"pedu":[2255925,174079],"pedha":[2394811]};

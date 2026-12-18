@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngu"]={"ngu":[1949345,171,68]};

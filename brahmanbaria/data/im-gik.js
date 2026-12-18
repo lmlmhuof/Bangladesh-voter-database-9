@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gik"]={"gika":[2495045]};

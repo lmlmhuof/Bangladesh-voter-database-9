@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jeg"]={"jega":[613668,1346148],"jegjosbor":[1549157],"jegoti":[1852614],"jeges":[2338038],"jegjasbor":[2494218]};

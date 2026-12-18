@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jeu"]={"jeur":[1328037],"jeuri":[1328580,407,78625,539,111369],"jeurer":[1375621,40179],"jeura":[1375755],"jeurenesa":[1415970],"jeun":[1423673]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bek"]={"bek":[907456],"bekari":[1247545,23683,251958],"bekond":[1412877],"bekondr":[1771946],"bekonth":[2214747]};

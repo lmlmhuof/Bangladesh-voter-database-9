@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ird"]={"irdiyak":[2580577]};

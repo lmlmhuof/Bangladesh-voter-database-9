@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fuk"]={"fukorudin":[64535],"fukir":[151110],"fuka":[474374,1514523],"fukur":[714478],"fukoran":[733258],"fuki":[1353297],"fukurudin":[1559510],"fukor":[1682872],"fukoraj":[1723974],"fuku":[1817173]};

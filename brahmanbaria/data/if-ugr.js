@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ugr"]={"ugrokond":[691217],"ugrokonth":[2085011,187]};

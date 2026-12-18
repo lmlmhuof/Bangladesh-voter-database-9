@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mso"]={"msob":[368447,1379314],"msor":[2003311]};

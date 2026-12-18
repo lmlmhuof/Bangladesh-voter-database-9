@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oam"]={"oamena":[1960652]};

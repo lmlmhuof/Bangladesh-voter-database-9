@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mup"]={"mupil":[1813677],"mupodinoma":[2356465]};
