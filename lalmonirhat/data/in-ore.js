@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ore"]={"ore":[6425],"oresa":[98998,8880,898032],"orej":[186906],"orebindu":[1093992]};

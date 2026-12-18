@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apa"]={"apaton":[66608,308502],"apatun":[451169],"apaya":[745705]};

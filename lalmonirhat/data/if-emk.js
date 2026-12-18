@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emk"]={"emkim":[1119694]};

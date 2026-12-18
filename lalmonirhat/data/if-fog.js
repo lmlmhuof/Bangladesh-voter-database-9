@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fog"]={"fogomudin":[1024637]};

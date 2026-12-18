@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sts"]={"stsida":[414355,451877]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bug"]={"bugol":[667698,42,35,172]};

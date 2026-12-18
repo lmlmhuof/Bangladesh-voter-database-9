@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arn"]={"arnis":[301536]};

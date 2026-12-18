@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lam"]={"lam":[317982,52819,7217]};

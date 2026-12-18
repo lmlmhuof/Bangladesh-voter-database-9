@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fad"]={"fada":[143900],"fadida":[806201]};

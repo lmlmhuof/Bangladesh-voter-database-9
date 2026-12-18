@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fib"]={"fibi":[622194,95745]};

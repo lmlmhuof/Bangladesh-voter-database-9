@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngi":[139756,2256]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kui"]={"kuimon":[103595],"kui":[216470,280317,307792],"kuiful":[569155]};

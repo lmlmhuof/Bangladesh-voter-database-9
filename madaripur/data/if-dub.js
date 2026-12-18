@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dub"]={"dubel":[175215],"duba":[196850],"dubder":[236704],"dubo":[652655],"duber":[664659],"dubor":[689432]};

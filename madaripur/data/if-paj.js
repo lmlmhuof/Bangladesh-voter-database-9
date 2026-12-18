@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:paj"]={"paju":[261462,498633,95214,137367,118183],"pajuri":[425130]};

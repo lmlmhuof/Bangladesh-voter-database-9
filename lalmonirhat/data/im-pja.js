@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pja"]={"pjana":[43607],"pjanoda":[246807],"pjam":[285743],"pjani":[336439,4109],"pjan":[336439,4109],"pjanopjani":[376675,6],"pjando":[453459],"pjamo":[472488,664691],"pjano":[515016],"pjaro":[546750,55689],"pjand":[585721],"pjanesbori":[616603],"pjanid":[740284],"pjant":[781905],"pjat":[861994],"pjapol":[1001227],"pjato":[1070829]};

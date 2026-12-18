@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opi"]={"opil":[550523,72822],"opimal":[995210]};

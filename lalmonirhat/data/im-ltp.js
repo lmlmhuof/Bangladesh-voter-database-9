@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltp"]={"ltpun":[1142547]};

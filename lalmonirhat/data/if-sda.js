@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sda"]={"sdar":[653629,146]};

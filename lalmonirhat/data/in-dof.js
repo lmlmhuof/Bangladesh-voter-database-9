@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dof"]={"dofadar":[136957],"dofil":[187386],"dofidul":[623548],"dofosir":[749919],"doful":[812598],"dofiyar":[969105],"dofir":[989757,129543]};

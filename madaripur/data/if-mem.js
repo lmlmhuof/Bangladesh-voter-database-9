@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mem"]={"membar":[148108,189036,67179,22401,575377,130091],"memobar":[413180],"membor":[426878],"mem":[632418],"memala":[863639]};

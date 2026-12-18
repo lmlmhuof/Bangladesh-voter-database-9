@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fat"]={"fatek":[47389],"fatik":[47415,201614],"fatem":[154488],"fatema":[269127],"fatan":[342059],"fateh":[409877],"fatebali":[430030],"fatasu":[564050],"fatu":[722751],"fate":[976069]};

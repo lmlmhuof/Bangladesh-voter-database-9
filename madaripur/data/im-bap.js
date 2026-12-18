@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bap"]={"bapiya":[291760,77,12],"bapi":[576342,100521,221583]};

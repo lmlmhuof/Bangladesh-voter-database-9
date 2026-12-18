@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ogo"]={"ogor":[50627,692835,2,7,4,2021],"ogolodar":[670517,6242,232,475]};

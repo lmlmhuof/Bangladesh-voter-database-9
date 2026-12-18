@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eda"]={"edar":[372450],"edali":[597295],"eda":[875934]};

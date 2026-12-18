@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ftf"]={"ftfon":[1058926]};

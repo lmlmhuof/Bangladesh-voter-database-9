@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kil"]={"kilosum":[131141,400372],"kilina":[237592],"kilokis":[771875,212021,111095]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nua"]={"nuab":[865293]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ope"]={"open":[35031,257220,32,330816],"openur":[486845]};

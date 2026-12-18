@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"datofat":[1119196],"dataram":[1144775]};

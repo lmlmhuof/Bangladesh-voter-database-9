@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eju"]={"ejul":[979006,73563],"eju":[991062,91010]};

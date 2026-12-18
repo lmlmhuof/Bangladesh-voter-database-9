@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dof"]={"doforon":[51133,121249],"dofiya":[124649],"dofiron":[170346],"dofeja":[698275],"dofiyon":[732711],"doful":[813652,66,134,430,89515,235003],"dofoda":[944139],"dofuron":[1052753]};

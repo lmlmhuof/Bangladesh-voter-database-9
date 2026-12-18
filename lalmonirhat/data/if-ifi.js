@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifi"]={"ifimudin":[556205],"ifi":[884628]};

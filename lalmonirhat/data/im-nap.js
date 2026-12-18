@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nap"]={"napiya":[565513,559817],"napeton":[1077668]};

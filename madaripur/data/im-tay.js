@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tay"]={"tayona":[113410],"tayebun":[184206],"taya":[386820],"tayebatun":[396323,93,196,105],"tayotun":[648306],"tayiba":[833994],"tayoton":[994719]};

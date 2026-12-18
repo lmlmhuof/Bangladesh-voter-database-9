@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rif"]={"rifaj":[134894,272281],"rifakul":[958201,243],"rifikul":[989610,117431],"rif":[1093531]};

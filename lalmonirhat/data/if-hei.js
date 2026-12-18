@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hei"]={"heiya":[1105766,1336,300]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tih"]={"tihoron":[82185,768848]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:njo"]={"njolosani":[34938],"njoko":[649843],"njorogendi":[703660],"njolomoni":[801378],"njondora":[867435],"njonobala":[973240]};

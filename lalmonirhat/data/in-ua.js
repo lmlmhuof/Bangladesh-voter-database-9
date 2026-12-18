@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ua"]={"ua":[294517,282785,119448]};

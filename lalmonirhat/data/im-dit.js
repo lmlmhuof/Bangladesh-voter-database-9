@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dit"]={"diti":[32872,82178,2],"ditipon":[1079226,11]};

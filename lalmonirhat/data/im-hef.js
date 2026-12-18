@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hef"]={"hefajoton":[469704,146585,2,2]};

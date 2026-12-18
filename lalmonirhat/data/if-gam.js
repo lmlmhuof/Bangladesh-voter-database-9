@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gam"]={"gamosu":[1009271,8,158,7798,222],"gamosum":[1024794]};

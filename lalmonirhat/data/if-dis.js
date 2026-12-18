@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dis"]={"disarul":[49379,130],"disu":[194091,1206,541636,96,274],"disar":[741798,394,332,182523],"disongkor":[862583,79667],"disngkor":[862698],"disangngkor":[945052],"disolam":[1107615]};

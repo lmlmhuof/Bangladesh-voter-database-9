@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:daf"]={"dafor":[1052753]};

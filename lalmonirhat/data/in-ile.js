@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ile"]={"ilekojon":[24186],"ileja":[36897,15120],"ile":[80165],"ilema":[167759],"ilekojan":[167787],"ileka":[285868],"ilekoson":[364776]};

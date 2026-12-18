@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:puk"]={"puksa":[675119],"pukiron":[828647],"pukula":[883188,44046],"pukiya":[1093727]};

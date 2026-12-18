@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tng"]={"tngri":[73379,29987,57411,6556,50755,74378,212]};

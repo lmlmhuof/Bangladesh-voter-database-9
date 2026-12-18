@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:odi"]={"odikari":[689558],"odita":[1105871]};

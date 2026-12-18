@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mts"]={"mtsori":[907580,109]};

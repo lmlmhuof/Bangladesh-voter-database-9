@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bsi"]={"bsi":[366850,762003]};

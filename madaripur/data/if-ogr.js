@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ogr"]={"ogrodut":[176633,5116],"ogrodeb":[985484,68977]};

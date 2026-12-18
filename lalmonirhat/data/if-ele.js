@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ele"]={"elemudin":[394507],"elem":[567293,64842]};

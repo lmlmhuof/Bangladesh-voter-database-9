@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fed"]={"fedos":[334428,557764,82972,149670],"fedosi":[573440,25601,50750]};

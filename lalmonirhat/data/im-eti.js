@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eti"]={"etiman":[167105],"etima":[223120],"etimon":[259385,386979,408,437,10,124019,5481,4,73,135],"etimonesa":[400813],"etimudin":[401356]};

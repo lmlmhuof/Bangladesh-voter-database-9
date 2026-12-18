@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hja"]={"hjalan":[66546,486707,49026,10595,31594],"hjajal":[626983,105505,4],"hjalon":[701312],"hjapi":[931758]};

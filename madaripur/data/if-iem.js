@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iem"]={"iemanoyarul":[193117]};

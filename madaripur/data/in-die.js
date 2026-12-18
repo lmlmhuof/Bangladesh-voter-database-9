@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:die"]={"diem":[287780,641057,138]};

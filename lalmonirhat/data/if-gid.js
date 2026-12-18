@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gid"]={"gidal":[42741,110312,373930],"gidhal":[45986],"gidam":[573288],"gida":[794706]};

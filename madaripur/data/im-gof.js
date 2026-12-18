@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gof"]={"gofurojan":[98774,561],"gofuron":[171972,492815,391346],"gofurun":[217922],"gofur":[220363,768624],"gofura":[267230,350496],"gofuli":[662166],"goful":[709877],"gofirun":[729337]};

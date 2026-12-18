@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tef"]={"tefadin":[1107168]};

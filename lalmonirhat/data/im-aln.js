@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aln"]={"alngamoyi":[205061],"alng":[778762,1249,185,320994,664],"alngnesa":[1101240]};

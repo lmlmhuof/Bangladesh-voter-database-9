@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dri"]={"drilu":[24701],"drilal":[164568,6976,11835,32822,353767,291995],"driji":[610213],"drikiram":[693250]};

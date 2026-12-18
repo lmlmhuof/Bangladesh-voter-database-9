@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:prn"]={"prngful":[677366]};

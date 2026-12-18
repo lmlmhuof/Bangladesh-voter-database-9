@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okj"]={"okjonath":[752846,279919]};

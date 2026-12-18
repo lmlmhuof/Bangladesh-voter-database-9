@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hid"]={"hidayatulah":[176599,810078],"hidayet":[385738,615061],"hidu":[406107]};

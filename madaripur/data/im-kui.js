@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kui"]={"kuin":[576397,312375,33037],"kuint":[1117451]};

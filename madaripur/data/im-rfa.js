@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rfa"]={"rfatema":[978489,115253]};

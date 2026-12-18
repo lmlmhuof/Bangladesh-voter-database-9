@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ogn"]={"ogni":[75042,171536,35758,45656,232362],"ognikant":[319051,11743,882,278],"ognikand":[330792]};

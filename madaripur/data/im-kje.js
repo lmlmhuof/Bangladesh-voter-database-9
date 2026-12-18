@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kje"]={"kjenti":[548060]};

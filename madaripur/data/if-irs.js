@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:irs"]={"irsed":[149814],"irsodali":[757928],"irsad":[892461,1370]};

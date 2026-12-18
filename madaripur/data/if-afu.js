@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afu"]={"afurodin":[56268],"afutajodin":[104547],"afu":[126345],"afubali":[733536],"aful":[835049,115371],"afuj":[1015351]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fau"]={"faukosa":[9499,1107486],"fauna":[35963,267051,25,2,330748],"fausoka":[58977],"fauk":[162625]};

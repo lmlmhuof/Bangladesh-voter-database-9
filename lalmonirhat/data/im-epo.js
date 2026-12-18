@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:epo"]={"epotibala":[838283],"epoton":[1116915]};

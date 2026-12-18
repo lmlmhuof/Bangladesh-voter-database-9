@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uan"]={"uan":[123026]};

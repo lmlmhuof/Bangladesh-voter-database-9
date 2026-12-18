@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nia"]={"niasa":[105211]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sti"]={"stiben":[258904],"stifan":[258926,1821],"stifen":[269585]};

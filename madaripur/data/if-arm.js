@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arm"]={"armed":[31505,745042],"armod":[1076666]};

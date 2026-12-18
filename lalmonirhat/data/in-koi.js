@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koi"]={"koiki":[67994],"koimala":[234289],"koisjolj":[245643],"koilani":[723564],"koimon":[1063751]};

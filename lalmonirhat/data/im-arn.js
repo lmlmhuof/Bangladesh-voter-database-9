@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:arn"]={"arnika":[169242,503785,368841,318,202],"arnisa":[631283,125783]};

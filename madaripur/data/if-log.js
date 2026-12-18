@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:log"]={"logudeb":[676456,1186]};

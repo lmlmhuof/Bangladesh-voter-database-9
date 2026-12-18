@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:neu"]={"neura":[647362]};

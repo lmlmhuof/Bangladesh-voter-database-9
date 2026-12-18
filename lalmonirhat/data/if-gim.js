@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gim"]={"gimudin":[797376,52392,2,129,145767,1279,128622],"gimudi":[995727,120]};

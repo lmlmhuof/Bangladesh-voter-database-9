@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mea"]={"mea":[873805,65998],"mearol":[927062]};

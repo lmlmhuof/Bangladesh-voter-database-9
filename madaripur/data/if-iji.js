@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iji"]={"ijibor":[179403,867566],"ijinudin":[298719],"ijir":[1002919],"ijimodin":[1132428]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tod"]={"todalukodar":[239633,835110],"todil":[277179],"toda":[757250]};

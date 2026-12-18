@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufo"]={"ufosed":[895133],"ufobar":[1009682],"ufor":[1080980,34071],"ufogar":[1086088,10],"ufogarot":[1086100]};

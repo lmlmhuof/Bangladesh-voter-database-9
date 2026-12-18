@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numol":[97742],"numu":[125918],"num":[829702],"numor":[1011652,1426],"numur":[1012602]};

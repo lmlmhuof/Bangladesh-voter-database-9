@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:upb"]={"upbala":[1119970]};

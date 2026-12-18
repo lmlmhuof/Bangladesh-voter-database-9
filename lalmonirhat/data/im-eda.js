@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eda"]={"edaton":[922197,40058]};

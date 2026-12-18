@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iba"]={"ibadul":[54684,476381,8041],"ibadot":[124269,599985],"ibarahim":[193409],"ibadat":[385371,375622,86805,6456,97593],"ibad":[733269],"iban":[758900],"ibarat":[956945]};

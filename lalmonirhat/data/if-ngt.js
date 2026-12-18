@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngt"]={"ngtu":[109544,197,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:med"]={"medo":[25654],"medomoyi":[76243],"medbajon":[101162],"medes":[103046],"med":[184916,43763,8,87101,95732,620772],"mede":[231841],"medi":[335425,153997,2],"medarun":[372489],"mediya":[1077059]};

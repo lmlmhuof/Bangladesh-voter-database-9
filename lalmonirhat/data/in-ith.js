@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ith"]={"ithila":[8713,731980],"ithun":[287638],"ithiopiya":[1045428]};

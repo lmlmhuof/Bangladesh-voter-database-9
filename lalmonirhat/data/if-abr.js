@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:abr"]={"abrokar":[21505],"abrogar":[92014,170470],"abri":[533573,2443],"abril":[698180,123527]};

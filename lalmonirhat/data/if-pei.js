@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pei"]={"peintar":[36118],"peinoja":[310958],"peida":[1096182]};

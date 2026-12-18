@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sne"]={"sneniyabad":[448996],"sneh":[518996,181104,2,36,27,447776],"snehalom":[700303]};

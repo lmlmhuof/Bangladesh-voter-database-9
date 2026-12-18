@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bia"]={"biasoma":[66245,319],"bias":[673227],"biabi":[796331,245607],"biamoma":[900482],"biama":[900832,1],"biasbas":[1110648]};

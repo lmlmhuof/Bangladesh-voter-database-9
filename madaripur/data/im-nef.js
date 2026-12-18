@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nef"]={"nefoton":[336],"nefa":[1013030,9,734]};

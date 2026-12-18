@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ete"]={"eteja":[235950,995,33,156,55590,800730]};

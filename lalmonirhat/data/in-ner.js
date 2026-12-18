@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ner"]={"nerogan":[33329],"nerondr":[91671],"neropetu":[98384],"neruram":[308364],"nerosa":[309181],"nerogendi":[322430,76008],"ners":[331146],"neramot":[366628],"nerendr":[556341],"ner":[671185]};

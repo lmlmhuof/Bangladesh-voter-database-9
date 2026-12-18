@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rod"]={"rodon":[77959],"rodhunath":[235676],"rodobudin":[324224],"rodohoman":[326399,284951,102667],"rodiyar":[343566],"rodit":[411943],"rodhin":[438589],"rodi":[520271],"rodar":[707097],"rodhesbor":[723598],"rodiul":[961687,41624],"rodhu":[1045112],"rodir":[1124790],"rodiujaman":[1131469,8076],"rodomojan":[1132702]};

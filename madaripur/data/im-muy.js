@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:muy"]={"muyori":[81357,53,51,181109,75387,294593,123568],"muyuri":[591408]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nt"]={"nt":[676187,285778,70390]};

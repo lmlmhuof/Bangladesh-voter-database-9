@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ota"]={"ota":[407230,236388],"otaba":[871474]};

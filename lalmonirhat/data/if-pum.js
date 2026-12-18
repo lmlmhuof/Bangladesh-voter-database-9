@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pum"]={"pumpojit":[243788],"pumojit":[388156],"pumen":[569072]};

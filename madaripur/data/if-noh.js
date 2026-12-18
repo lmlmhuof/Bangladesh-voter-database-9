@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:noh"]={"nohori":[293492,7063,95579,133337,80106],"nohor":[306592,16978,46543],"nohamad":[452020],"nohaoladar":[508092],"nohuri":[510193,607264],"nohu":[813374,1275,102375],"nohir":[823266],"nohoman":[1037859],"nohomali":[1057044],"nohom":[1131875]};

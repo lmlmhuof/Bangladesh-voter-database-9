@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jat"]={"jatun":[132841,313249,66703,469992],"jatsna":[560826]};

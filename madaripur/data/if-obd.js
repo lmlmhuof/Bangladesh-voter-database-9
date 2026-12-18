@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obd"]={"obdur":[507485],"obdul":[650871,86345,8023],"obde":[1134163]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dig"]={"digojan":[48211,17,206,172663],"digal":[659214,36905]};
