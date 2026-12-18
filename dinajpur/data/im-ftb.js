@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ftb"]={"ftbanu":[953617,297761]};

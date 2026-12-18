@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mig"]={"migotos":[630932],"migayel":[2587928]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"grajudin":[92609],"grabiyel":[93150,68323,780062],"gram":[101846,745150],"gradriyel":[143697],"grast":[1167073],"grabil":[2051732],"grabrel":[2107144],"grabriyel":[2148510],"gragori":[2254465]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dag"]={"daga":[156835,66,2,21,43,103,36],"dagodhu":[791319],"dagu":[844028],"dagone":[1766436],"dag":[1799186,492]};

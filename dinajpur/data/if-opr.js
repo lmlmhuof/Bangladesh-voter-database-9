@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opr"]={"oprapj":[1143396]};

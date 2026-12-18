@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kea"]={"kea":[712817,14,575570,967322]};

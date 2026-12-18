@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gid"]={"gido":[261632],"gidoy":[560737],"gidh":[594864],"gidamuni":[756651],"gida":[826767],"gidiri":[1909756]};

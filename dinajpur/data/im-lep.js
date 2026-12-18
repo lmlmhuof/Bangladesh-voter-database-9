@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lep"]={"leposiya":[2043317],"lepoful":[2248589],"lepo":[2440499],"leposiyara":[2496805,44195,107478],"leposi":[2500539,22,83668],"leposiara":[2584234]};

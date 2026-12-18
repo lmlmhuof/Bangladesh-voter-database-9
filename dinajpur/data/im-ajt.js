@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ajt"]={"ajt":[1200862]};

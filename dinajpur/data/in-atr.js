@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atr"]={"atri":[776995,725978,514744]};

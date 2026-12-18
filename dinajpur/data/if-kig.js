@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kig"]={"kigaru":[504654,412319,192577,623],"kigun":[2449733]};

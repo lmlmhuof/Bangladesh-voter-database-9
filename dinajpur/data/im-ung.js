@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ung"]={"ungi":[416928,12,26,20,496927],"unguli":[801247],"ungkuren":[1120921]};

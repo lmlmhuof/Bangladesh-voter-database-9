@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pjo"]={"pjontik":[240286,1068]};

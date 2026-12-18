@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:het"]={"het":[420467],"hetab":[428224,5375,46726,95494],"hetabodin":[578856],"hetabudin":[644193],"hetim":[940363,184815],"hetatulah":[1271084],"hetang":[2207327],"hetaru":[2334938],"heten":[2342594,165]};

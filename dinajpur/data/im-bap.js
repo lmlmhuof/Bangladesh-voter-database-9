@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bap"]={"bape":[72705],"bapimon":[333844],"bapi":[380703,732865,545824,634176],"bapomoni":[411759],"bapura":[484656],"bapoti":[610652],"bapon":[625941],"bap":[994279],"bapuri":[1166389],"baposi":[1195392],"bapa":[1508622],"bapotis":[1812860,140507],"bapiya":[2293407],"bapola":[2607425]};

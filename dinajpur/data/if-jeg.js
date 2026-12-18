@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jeg"]={"jegodis":[340963],"jeges":[374479,371111,437421,154614,614186],"jegaru":[378578,797725],"jegendr":[832162],"jegeru":[906813],"jegelu":[996736],"jegen":[1006549],"jegin":[1168712],"jegindr":[1468140],"jeger":[1548125,2,2,26],"jegosbor":[1799381],"jegotis":[1840014],"jegatos":[2142627],"jegam":[2311112],"jegon":[2586460]};

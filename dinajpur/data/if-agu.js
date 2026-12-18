@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agu"]={"agustos":[141938,2153625],"aguniya":[399992,1391520],"agunu":[528624,936096],"aguru":[1008934,53],"aguya":[1656344,54]};

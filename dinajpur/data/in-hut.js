@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hut"]={"hutora":[67126],"hutis":[1331217,113239,265062,45153],"hut":[2227229],"hutasi":[2595757]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"datu":[806326,40879,30466],"data":[2419967]};

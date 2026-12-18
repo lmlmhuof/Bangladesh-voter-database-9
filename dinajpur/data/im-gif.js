@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gif"]={"gifon":[1771000],"gifuron":[2222961]};

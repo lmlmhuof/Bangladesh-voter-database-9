@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usb"]={"usbori":[1050873]};

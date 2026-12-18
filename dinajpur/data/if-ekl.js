@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ekl"]={"eklas":[1441254,595560]};

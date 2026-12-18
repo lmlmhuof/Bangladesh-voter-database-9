@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mku"]={"mkura":[1685461,945370]};

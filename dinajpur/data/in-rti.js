@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rti"]={"rtiki":[141934,2086334,87580],"rtigja":[295279]};

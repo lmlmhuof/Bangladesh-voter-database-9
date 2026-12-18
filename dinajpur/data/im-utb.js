@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utb"]={"utbala":[2271827]};

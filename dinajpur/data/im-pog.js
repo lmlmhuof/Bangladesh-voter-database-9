@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pog"]={"pogoli":[907572],"pogodar":[2313636],"pogel":[2552479]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bko"]={"bkor":[2393769,212070]};

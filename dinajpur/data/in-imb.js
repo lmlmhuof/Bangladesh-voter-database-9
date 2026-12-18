@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imb"]={"imbor":[521722],"imbanuyel":[2588603]};

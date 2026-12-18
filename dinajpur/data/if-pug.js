@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pug"]={"pugolu":[2010389]};

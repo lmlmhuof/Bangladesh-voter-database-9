@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mup"]={"mupti":[223989],"mupni":[1198582],"mupol":[2205451,346316]};

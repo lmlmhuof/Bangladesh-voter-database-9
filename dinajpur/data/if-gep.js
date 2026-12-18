@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gep"]={"gepal":[166986,488806,14135],"gepa":[378039],"gependr":[597292],"gepen":[988909],"gepesbor":[1165318],"geparam":[1469145],"gepatulja":[1802948],"gepon":[1851815]};

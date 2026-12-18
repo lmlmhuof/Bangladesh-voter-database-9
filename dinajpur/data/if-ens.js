@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ens"]={"ensar":[1259160,997478],"ensab":[2395396]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rpu"]={"rpunima":[282568],"rpun":[664164]};

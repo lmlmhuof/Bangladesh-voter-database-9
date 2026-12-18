@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ska"]={"skatun":[646916],"skala":[987416]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kth"]={"kthu":[740284,2,6,2,565551]};

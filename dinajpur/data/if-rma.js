@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rma"]={"rmadi":[1983788,483056]};

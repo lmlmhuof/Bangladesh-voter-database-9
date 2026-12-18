@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pou"]={"pousi":[378477,706996]};

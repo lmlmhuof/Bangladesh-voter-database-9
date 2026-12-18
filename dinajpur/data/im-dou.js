@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dou"]={"doulotul":[106829],"doulotun":[209484],"douboti":[381964],"douloton":[462907],"doulatun":[2527993]};

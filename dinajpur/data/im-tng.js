@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tng"]={"tngki":[391316,520307],"tngi":[486856,171240,326676],"tnguli":[698738],"tngk":[741939],"tngoli":[793138,272801],"tngrui":[2611295]};

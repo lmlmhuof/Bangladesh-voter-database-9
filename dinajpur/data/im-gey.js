@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gey"]={"geyamoni":[90198],"geyad":[123385],"geya":[243637],"geyo":[312608],"geyorani":[312621],"geye":[690737],"geyason":[1096259]};

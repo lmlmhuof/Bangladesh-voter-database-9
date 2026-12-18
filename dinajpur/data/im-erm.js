@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:erm"]={"ermeniya":[2061006]};

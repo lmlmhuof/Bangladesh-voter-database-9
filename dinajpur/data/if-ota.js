@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ota"]={"otanon":[249843,8232],"otab":[303412,186916],"otabon":[815182],"otali":[928659],"otar":[962140,1547347],"otaj":[1863709]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imp"]={"impefan":[2148261]};

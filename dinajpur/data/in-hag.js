@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hag"]={"haguru":[447269],"haguri":[600640,1809715],"hago":[601050,21837],"hagu":[2037097]};

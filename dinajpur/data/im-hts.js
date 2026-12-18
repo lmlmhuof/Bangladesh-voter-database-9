@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hts"]={"htsori":[1216801],"htsbori":[1571464]};

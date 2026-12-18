@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bng"]={"bngsi":[232716,520653,26920,226734],"bngki":[243746,1786861],"bngsbori":[591035],"bng":[684645],"bngko":[699164],"bngila":[699853],"bngo":[723437],"bngoli":[992962],"bngi":[996454],"bngk":[1000239],"bngkodini":[1540027,2],"bngini":[2295510]};

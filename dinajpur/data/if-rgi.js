@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rgi"]={"rgij":[467758,322960],"rgija":[1193224,4616]};

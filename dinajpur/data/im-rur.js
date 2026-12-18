@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rur"]={"ruram":[141983,2868],"ruraya":[477995],"rurina":[662221],"ruri":[829027,1382409],"ruraran":[967396],"ruriya":[1007977,174527,323829,682544,112895,5259,91324],"ruron":[1296496],"ruromali":[1706551],"rurth":[2321360],"rureda":[2366083],"ruruposana":[2503213],"rurjina":[2510015],"rur":[2642084]};

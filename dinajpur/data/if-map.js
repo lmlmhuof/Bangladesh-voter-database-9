@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:map"]={"mapir":[921499],"mapatula":[2287679],"mapi":[2341463],"mapos":[2594079]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ene"]={"enedrokita":[91921],"enet":[132649,162443],"enetani":[141986,1871094],"enesa":[996804,1409460],"enedakisor":[1266261],"eneka":[1409751,866007],"enejola":[1417447],"enefa":[1630814,1406,243814],"eneja":[1956649],"enesta":[2188436],"ene":[2592396],"enetonius":[2594190]};

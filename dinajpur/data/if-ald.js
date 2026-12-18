@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ald"]={"ald":[2589839,18]};

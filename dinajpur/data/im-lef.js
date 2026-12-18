@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lef"]={"lefon":[320795],"lefa":[474408],"lefati":[600210],"lefosiya":[2043664,455769,4406],"lefatun":[2095471],"lefosiyara":[2478540],"lefosi":[2486815,66],"lefali":[2619596],"lefalika":[2651197,2,7,205]};

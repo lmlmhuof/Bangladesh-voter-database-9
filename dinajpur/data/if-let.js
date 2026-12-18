@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:let"]={"letu":[221652,761002,119766,1358765],"letab":[259951],"letfol":[533223],"leto":[1013082],"letode":[1765146],"leta":[1979775,227734],"leteman":[2279351]};

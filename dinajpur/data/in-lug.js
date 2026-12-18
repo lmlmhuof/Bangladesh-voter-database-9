@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lug"]={"lugodi":[528524,1527299],"lugona":[813026],"luga":[1193644],"lugen":[2297338],"lugu":[2591639]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:prn"]={"prn":[3344],"prnath":[1184692,2,2,4]};

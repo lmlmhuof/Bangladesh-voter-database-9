@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mef"]={"mefotahur":[189619],"mefor":[287929],"mefajol":[400903,1432975,359598,109724,10722],"mefaj":[423905,376578,1182474],"mefan":[701503],"mefotahul":[809937,910568,545724],"mefotajur":[1665683,353,23],"mefota":[1741162],"mefotaul":[1944560],"mefar":[2051495],"mefatulja":[2647917]};

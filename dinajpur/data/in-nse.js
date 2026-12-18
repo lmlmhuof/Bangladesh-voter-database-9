@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nse"]={"nsela":[986575]};

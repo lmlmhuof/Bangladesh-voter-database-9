@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ps"]={"ps":[1845093,552440]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ktu"]={"ktu":[1762875,207036,465679,6279,25,12064]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:def"]={"defiron":[561236,74260,74],"defo":[662617],"deful":[995799]};

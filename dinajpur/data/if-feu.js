@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:feu"]={"feudosi":[2092354]};

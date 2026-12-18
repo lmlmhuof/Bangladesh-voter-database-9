@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jup"]={"jupu":[88866],"juposi":[137319],"jupendr":[625970],"jupikant":[1211801,415396],"jupa":[2103394,69,565]};

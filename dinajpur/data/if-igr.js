@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:igr"]={"igresius":[2292951]};

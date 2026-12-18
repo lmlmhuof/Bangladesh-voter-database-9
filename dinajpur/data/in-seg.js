@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:seg"]={"segupta":[113882,4503,10170],"segom":[168197,402126,78777,110610,136359],"segeli":[444188],"segen":[719581,154750],"segun":[920187],"segenodar":[1964084]};

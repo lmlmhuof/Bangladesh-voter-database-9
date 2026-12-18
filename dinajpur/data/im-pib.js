@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pib"]={"pibonij":[464540,43],"pibi":[642391,1977358],"pibobala":[785343],"pibera":[2439869]};
